@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    margin: auto;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.count{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.count div{
+    font-size: 80px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.btns button{
+    padding: 10px 30px;
+    font-weight: 600;
+    margin-left: 10px;
+    border: none;
+    color: #fff;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.btns button:first-child{
+    background: rgb(15, 154, 15);
+}
+.btns button:nth-child(2){
+    background: rgb(154, 15, 15);
+}
+.btns button:last-child{
+    background: rgb(15, 94, 154);
+}

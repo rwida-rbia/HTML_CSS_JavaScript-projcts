@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #135363;
+}
+.tabs .items{
+    background-color: #96daeb;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.tabs .items .item1,
+.tabs .items .item2,
+.tabs .items .item3{
+    width: 500px;
+ 
+}

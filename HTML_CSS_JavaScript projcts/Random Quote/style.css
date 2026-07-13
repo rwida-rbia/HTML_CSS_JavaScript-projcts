@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    height: 100vh;
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 0 100px ;
+}
+.quoteOutput span{
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 700px;
+    line-height: 1.5;
+    letter-spacing: 1.5;
+    margin: auto;
+}
+.authorOutput small{
+    font-size: 20px;
+    display: flex;
+    align-items: right;
+    justify-content: right;
+    width: 700px;
+    line-height: 1.5;
+    letter-spacing: 1.5;
+    margin: 40px auto;
+}
+.btn{
+    border: none;
+    background-color: green;
+    padding: 10px 15px;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+}

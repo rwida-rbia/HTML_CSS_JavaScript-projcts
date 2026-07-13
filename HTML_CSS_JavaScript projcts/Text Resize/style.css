@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    height: 100vh;
+    text-align: center;
+}
+#app h1{
+    font-size: 70px;
+    text-transform: uppercase;
+}
+#fontSize{
+    margin: 50px 0;
+    text-transform: uppercase;
+}
+label{
+    font-size: 20px;
+    text-transform: capitalize;
+}

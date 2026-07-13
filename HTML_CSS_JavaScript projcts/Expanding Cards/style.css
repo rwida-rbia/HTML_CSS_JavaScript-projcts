@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #333;
+}
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.cards .card{
+    width: 50px;
+    height: 450px;
+    border-radius: 20px;
+    box-shadow: 0 0 5px 4px #87878725;
+    opacity: 0.4;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.cards .card img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.cards .card.active{
+      width: 400px;
+      opacity: 1;
+}
+.cards .card:hover{
+    opacity: 1;
+}

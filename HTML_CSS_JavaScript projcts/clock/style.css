@@ -1,0 +1,106 @@
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#dff7ff,#b7e4f1);
+}
+
+.clock{
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    position: relative;
+    background: radial-gradient(circle,#2f6f7c,#163d45);
+    border: 10px solid #ffffff;
+    box-shadow:
+        0 0 30px rgba(0,0,0,.2),
+        inset 0 0 25px rgba(255,255,255,.15);
+}
+
+/* الأرقام */
+.clock .number div{
+    position: absolute;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(255,255,255,.4);
+}
+
+.twelve{
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.three{
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.six{
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nine{
+    left: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* مركز الساعة */
+.arrows::before{
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background: white;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 10;
+    box-shadow: 0 0 15px white;
+}
+
+/* العقارب */
+.hour,
+.minute,
+.second{
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform-origin: bottom center;
+    border-radius: 20px;
+}
+
+.hour{
+    width: 8px;
+    height: 110px;
+    background: #ffd60a;
+    transform: translateX(-50%) rotate(320deg);
+}
+
+.minute{
+    width: 5px;
+    height: 150px;
+    background: #4cc9f0;
+    transform: translateX(-50%) rotate(90deg);
+}
+
+.second{
+    width: 2px;
+    height: 180px;
+    background: #ff4d6d;
+    transform: translateX(-50%) rotate(180deg);
+}

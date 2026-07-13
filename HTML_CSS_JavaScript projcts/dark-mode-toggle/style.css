@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --white: #fff;
+    --black: #000;
+}
+
+body.black{
+    --white: #000;
+    --black: #fff;
+}
+
+body{
+    background: var(--white);
+    color: var(--black);
+    margin: 50px auto;
+    transition: 0.5s;
+}
+
+.dark-mode{
+    width: 100px;
+    height: 40px;
+    background: #c5c5c5;
+    border-radius: 20px;
+    margin: auto;
+    padding: 3px;
+    position: relative;
+    cursor: pointer;
+}
+
+.circle-dark{
+    width: 34px;
+    height: 34px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    left: 3px;
+    top: 3px;
+    transition: 0.5s;
+}
+
+.circle-dark.active{
+    left: 63px;
+}

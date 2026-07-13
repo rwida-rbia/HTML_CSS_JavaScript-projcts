@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+}
+h1{
+    color: brown;
+    text-transform: uppercase;
+    font-size: 50px;
+}
+h2{
+    color: green;
+    font-size: 100px; 
+    margin: 40px 0;
+}
+
+button{
+    padding: 10px 20px;
+    border: none;
+    font-size: 25px;
+    color: #fff;
+    cursor: pointer;
+}
+.green{
+    background: green;
+}
+.gray{
+    background: gray;
+}
+.red{
+    background-color: red;
+}

@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Almarai", sans-serif;
+}
+
+body{
+    background-color: #cbf5e2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.calendar{
+    background-color: #000;
+    color: #fff;
+    border-radius: 20px;
+    width: 500px;
+}
+
+.calendar-header{
+    background-color: rgb(56, 175, 145);
+    padding: 20px;
+    border-radius: 20px 20px 0 0; 
+    text-align: center;
+}
+
+.month{
+    text-transform: uppercase;
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.year{
+    font-size: 18px;
+}
+
+.calendar-body{
+    padding: 20px;
+}
+
+.day,
+.dates{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.dates span{
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.dates span:hover{
+    border: 1px solid #ffffff75;
+}
+
+.dates span.active{
+    border: 1px solid  rgb(46, 149, 123);
+    background-color: rgb(56, 175, 145);
+}

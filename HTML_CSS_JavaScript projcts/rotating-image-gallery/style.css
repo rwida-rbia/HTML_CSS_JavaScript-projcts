@@ -1,0 +1,53 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #000; /* خلفية سوداء مثل الصورة */
+    /* المنظور (Perspective) هو السر هنا، يعطي عمقاً للمشهد البصري */
+    perspective: 1200px; 
+    overflow: hidden;
+}
+
+.gallery {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px; /* المسافة بين الصورة الوسطى والجانبية */
+    /* تفعيل الحفاظ على الأبعاد الثلاثية للأبناء */
+    transform-style: preserve-3d; 
+}
+
+.gallery img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+    /* إضافة حركة ناعمة عند التنقل أو التحويل */
+    transition: transform 0.5s ease; 
+}
+
+/* 1. الصورة التي على اليسار: نلفها لليمين قليلاً ونحركها بالعمق */
+.gallery img:nth-child(1) {
+    transform: rotateY(45deg) translateZ(-50px);
+    opacity: 0.7; /* تقليل الإضاءة قليلاً للتركيز على الوسطى */
+}
+
+/* 2. الصورة التي في الوسط: تظل مستقيمة ومتقدمة للأمام */
+.gallery img:nth-child(2) {
+    transform: rotateY(0deg) translateZ(50px);
+    opacity: 1; /* إضاءة كاملة */
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.1); /* ظل خفيف لإبرازها */
+}
+
+/* 3. الصورة التي على اليمين: نلفها لليسار قليلاً ونحركها بالعمق */
+.gallery img:nth-child(3) {
+    transform: rotateY(-45deg) translateZ(-50px);
+    opacity: 0.7; /* تقليل الإضاءة قليلاً */
+}

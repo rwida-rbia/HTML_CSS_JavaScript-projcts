@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Almarai:wght@300;400;700;800&family=Cabin:ital,wght@0,400..700;1,400..700&family=Cairo:wght@200..1000&family=El+Messiri:wght@400..700&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Kufi+Arabic:wght@100..900&family=Noto+Sans+Arabic:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Readex+Pro:wght@160..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+body{
+    background: #eefbff;
+    margin: 50px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    text-align: center;
+    font-size: 30px;
+    color: #2e7388;
+}
+
+audio{
+    margin: 50px;
+    box-shadow: 0 0 4px 3px #a3bcc345;
+    border-radius: 50px;
+}
+
+ul li{
+    list-style: none;
+    background-color: #6ab5cc;
+    color: #ffffff;
+    text-align: center;
+    margin: 20px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    gap: 30px;
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ul  i{
+    color: #ffffff;
+}

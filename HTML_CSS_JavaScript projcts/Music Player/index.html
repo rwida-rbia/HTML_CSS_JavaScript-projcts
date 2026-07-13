@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>music-player</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+   <div class="container">
+     <h1>اقرأ واستمع </h1>
+
+    <audio id="sound" controls ></audio>
+
+    
+
+    <ul id="ul">
+        <li data-song="songs/1.mp3"><i class="fa-solid fa-volume-high"></i>  سورة الفاتحة</li>
+        <li data-song="songs/2.mp3"><i class="fa-solid fa-volume-high"></i>  المعوذات</li>
+    </ul>
+
+
+   </div>
+
+    <script>
+      let sound = document.getElementById("sound");
+      let dataSong = document.querySelectorAll("#ul li");
+
+    dataSong.forEach(data => {
+
+    data.style.background = "#6ab5cc";
+
+    data.addEventListener("click", function () {
+
+        dataSong.forEach(item => {
+            item.style.background = "#6ab5cc";
+        });
+
+        this.style.background = "#333";
+
+        sound.src = this.dataset.song;
+        sound.play();
+    });
+
+});
+    </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background: #0f172a;
+}
+
+.container{
+    min-height: 100vh;
+}
+
+.digital_clock{
+    background: #1e293b;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+    border: 2px solid #334155;
+    box-shadow: 0 0 35px rgba(56, 191, 248, 0.093);
+    gap: 10px;
+    font-size: 150px;
+    font-weight: bold;
+    margin: 50px auto;
+    padding: 70px 0;
+}
+.digital_clock .clock{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.digital_clock .time{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.digital_clock .hour{
+    color: #38bdf8;
+    text-shadow: 0 0 15px rgba(56, 191, 248, 0);
+}
+
+.digital_clock .dots{
+    color: #8bc3eb;
+}
+
+.digital_clock .minute{
+    color: #5ebce4;
+    text-shadow: 0 0 15px rgba(41, 115, 147, 0.733);
+}
+.digital_clock .Seconds{
+    font-size: 18px;
+    color: #8bc3eb;
+    text-shadow: 0 0 15px rgba(41, 115, 147, 0.733);
+    padding-top: 20px;
+    padding-left: 20px;
+}
+
+.time-day{
+    font-size: 30px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5c9cc9;
+    margin-top: 30px;
+    gap: 10px;
+}
